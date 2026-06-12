@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YourApp · Leads</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234f46e5'/><rect x='28' y='24' width='44' height='52' rx='6' fill='white'/><rect x='36' y='36' width='28' height='5' rx='2.5' fill='%234f46e5'/><rect x='36' y='48' width='28' height='5' rx='2.5' fill='%23c7d2fe'/><rect x='36' y='60' width='18' height='5' rx='2.5' fill='%23c7d2fe'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Top bar (always visible) -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 100 100" width="22" height="22"><rect width="100" height="100" rx="22" fill="currentColor"/><rect x="28" y="24" width="44" height="52" rx="6" fill="white"/><rect x="36" y="36" width="28" height="5" rx="2.5" fill="currentColor"/><rect x="36" y="48" width="28" height="5" rx="2.5" fill="#c7d2fe"/><rect x="36" y="60" width="18" height="5" rx="2.5" fill="#c7d2fe"/></svg>
+        </span>
+        <span class="brand-name">YourApp</span>
+        <span class="brand-tag">Leads</span>
+      </div>
+
+      <!-- Connected-account header (shown only in the linked state) -->
+      <div id="account" class="account hidden">
+        <span class="account-avatar" id="account-avatar">A</span>
+        <span class="account-meta">
+          <span class="account-email" id="account-email"></span>
+          <span class="account-sheet">
+            <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="#188038" d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-8 14H7v-2h4Zm0-4H7v-2h4Zm0-4H7V7h4Zm6 8h-4v-2h4Zm0-4h-4v-2h4Zm0-4h-4V7h4Z"/></svg>
+            <span id="account-sheet-name"></span>
+          </span>
+        </span>
+        <button class="linklike js-disconnect">Disconnect</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- ───────── State 1: disconnected ───────── -->
+      <section id="state-disconnected" class="state state-center hidden">
+        <div class="empty-card">
+          <div class="empty-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-8 14H7v-2h4Zm0-4H7v-2h4Zm0-4H7V7h4Zm6 8h-4v-2h4Zm0-4h-4v-2h4Zm0-4h-4V7h4Z"/></svg>
+          </div>
+          <h1>Connect your Google Sheets</h1>
+          <p>YourApp keeps your leads in sync with a Google Sheet you already use. Connect your account to get started.</p>
+          <button id="btn-connect" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#fff" d="M24 9.5c3.5 0 6.6 1.2 9 3.6l6.7-6.7C35.6 2.5 30.2 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.8 6.1C12.2 13.5 17.6 9.5 24 9.5Z" opacity=".0"/></svg>
+            Connect Google Sheets
+          </button>
+          <p class="muted-small">We only access the spreadsheet you choose.</p>
+        </div>
+      </section>
+
+      <!-- ───────── State 2: connected, no spreadsheet ───────── -->
+      <section id="state-connect-sheet" class="state state-center hidden">
+        <div class="empty-card">
+          <div class="step-badge">
+            <span class="step-dot"></span> Connected as <strong id="connected-email">…</strong>
+          </div>
+          <h1>Link a spreadsheet</h1>
+          <p>Paste the URL of the Google Sheet that holds your leads. We’ll keep it in sync from here on.</p>
+          <form id="form-spreadsheet" class="link-form">
+            <input id="input-url" type="text" placeholder="https://docs.google.com/spreadsheets/d/…" autocomplete="off" />
+            <button class="btn btn-primary" type="submit">Link spreadsheet</button>
+          </form>
+          <p id="url-error" class="form-error hidden"></p>
+          <button class="linklike js-disconnect">Use a different account</button>
+        </div>
+      </section>
+
+      <!-- ───────── State 3: linked ───────── -->
+      <section id="state-linked" class="state hidden">
+        <div class="workspace">
+          <section class="content">
+            <!-- Agent command bar — minimal, pinned at the top -->
+            <div class="agent-bar" id="agent">
+              <form id="form-chat" class="agent-input">
+                <span class="agent-spark" aria-hidden="true">✦</span>
+                <input id="chat-text" placeholder="Ask the agent to change your sheet…" autocomplete="off" />
+                <button class="btn btn-primary" type="submit">Send</button>
+              </form>
+              <div class="suggestions" id="suggestions">
+                <button class="chip" type="button">Add a row: ORD-2099, Nango Pro, West, 4200</button>
+                <button class="chip" type="button">Replace all Gadget Pro with Nango Pro</button>
+                <button class="chip" type="button">How many orders are from the South region?</button>
+              </div>
+              <div class="messages" id="messages" aria-live="polite"></div>
+            </div>
+
+            <div class="toolbar">
+              <div class="toolbar-title" aria-live="polite">
+                <h2>Sheet rows</h2>
+                <span id="sync-status" class="sync-state sync-state--idle">
+                  <span class="sync-dot"></span>
+                  <span id="sync-status-label">sync idle</span>
+                </span>
+                <span id="sync-records" class="sync-detail">0 rows cached</span>
+                <span class="synced" id="synced-label">last synced just now</span>
+                <span id="sync-frequency" class="sync-detail">every hour</span>
+                <span id="sync-next" class="sync-detail">next run pending</span>
+              </div>
+              <div class="toolbar-actions">
+                <button id="btn-refresh" class="btn btn-ghost btn-icon" aria-label="Refresh rows" title="Refresh rows">
+                  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M17.65 6.35A8 8 0 1 0 19.73 14h-2.08A6 6 0 1 1 12 6a5.9 5.9 0 0 1 4.2 1.8L13 11h7V4Z"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="sheet-table">
+                <thead>
+                  <tr id="column-headings">
+                    <th>Name</th><th>Email</th><th>Company</th><th>Status</th><th>Added</th>
+                  </tr>
+                </thead>
+                <tbody id="rows"></tbody>
+              </table>
+            </div>
+
+            <form id="form-add" class="add-row">
+              <div id="add-fields" class="add-fields"></div>
+              <button class="btn btn-secondary" type="submit">+ Add row</button>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

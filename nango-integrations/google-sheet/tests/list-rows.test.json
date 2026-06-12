@@ -1,0 +1,915 @@
+{
+  "input": {
+    "limit": 5
+  },
+  "output": {
+    "spreadsheetId": "1ByCvNNPORYq00exSfbxbom8kt_1AvqACP-BzOS8B8dU",
+    "sheetTitle": "Sheet1",
+    "columns": [
+      "Order ID",
+      "Date",
+      "Product",
+      "Region",
+      "Amount (USD)"
+    ],
+    "rowCount": 102,
+    "rows": [
+      {
+        "rowNumber": 2,
+        "values": [
+          "ORD-1001",
+          "2026-06-04",
+          "Nango Demo",
+          "East",
+          "1262.21"
+        ],
+        "data": {
+          "Order ID": "ORD-1001",
+          "Date": "2026-06-04",
+          "Product": "Nango Demo",
+          "Region": "East",
+          "Amount (USD)": "1262.21"
+        }
+      },
+      {
+        "rowNumber": 3,
+        "values": [
+          "ORD-1002",
+          "2026-02-24",
+          "Gadget Max",
+          "Central",
+          "480.35"
+        ],
+        "data": {
+          "Order ID": "ORD-1002",
+          "Date": "2026-02-24",
+          "Product": "Gadget Max",
+          "Region": "Central",
+          "Amount (USD)": "480.35"
+        }
+      },
+      {
+        "rowNumber": 4,
+        "values": [
+          "ORD-1003",
+          "2026-04-02",
+          "Widget Pro",
+          "North",
+          "1132.26"
+        ],
+        "data": {
+          "Order ID": "ORD-1003",
+          "Date": "2026-04-02",
+          "Product": "Widget Pro",
+          "Region": "North",
+          "Amount (USD)": "1132.26"
+        }
+      },
+      {
+        "rowNumber": 5,
+        "values": [
+          "ORD-1004",
+          "2026-05-20",
+          "Widget Pro",
+          "Central",
+          "1034.25"
+        ],
+        "data": {
+          "Order ID": "ORD-1004",
+          "Date": "2026-05-20",
+          "Product": "Widget Pro",
+          "Region": "Central",
+          "Amount (USD)": "1034.25"
+        }
+      },
+      {
+        "rowNumber": 6,
+        "values": [
+          "ORD-1005",
+          "2026-06-23",
+          "Module One",
+          "South",
+          "2273.58"
+        ],
+        "data": {
+          "Order ID": "ORD-1005",
+          "Date": "2026-06-23",
+          "Product": "Module One",
+          "Region": "South",
+          "Amount (USD)": "2273.58"
+        }
+      }
+    ]
+  },
+  "nango": {
+    "getConnection": {},
+    "getMetadata": {
+      "spreadsheetId": "1ByCvNNPORYq00exSfbxbom8kt_1AvqACP-BzOS8B8dU"
+    }
+  },
+  "api": {
+    "get": {
+      "/v4/spreadsheets/1ByCvNNPORYq00exSfbxbom8kt_1AvqACP-BzOS8B8dU": {
+        "response": {
+          "sheets": [
+            {
+              "properties": {
+                "title": "Sheet1",
+                "index": 0
+              }
+            }
+          ]
+        },
+        "status": 200,
+        "headers": {
+          "date": "Fri, 12 Jun 2026 13:15:19 GMT",
+          "content-type": "application/json; charset=UTF-8",
+          "transfer-encoding": "chunked",
+          "connection": "keep-alive",
+          "x-xss-protection": "0",
+          "x-content-type-options": "nosniff",
+          "x-download-options": "noopen",
+          "x-frame-options": "SAMEORIGIN",
+          "x-dns-prefetch-control": "off",
+          "strict-transport-security": "max-age=5184000; includeSubDomains",
+          "content-security-policy-report-only": "default-src 'self' https://app.nango.dev https://api.nango.dev https://connect.nango.dev;child-src 'self';connect-src 'self' https://*.google-analytics.com https://*.sentry.io https://app.nango.dev https://api.nango.dev wss://api.nango.dev/ https://connect.nango.dev https://*.posthog.com https://*.stripe.com;font-src 'self' https://*.googleapis.com https://*.gstatic.com;frame-src 'self' https://accounts.google.com https://app.nango.dev https://api.nango.dev https://connect.nango.dev https://www.youtube.com https://*.stripe.com;img-src 'self' data: https://app.nango.dev https://api.nango.dev https://*.google-analytics.com https://*.googleapis.com https://*.posthog.com https://img.logo.dev https://*.ytimg.com;manifest-src 'self';media-src 'self';object-src 'self';script-src 'self' 'unsafe-eval' 'unsafe-inline' https://app.nango.dev https://api.nango.dev https://*.stripe.com https://*.google-analytics.com https://*.googleapis.com https://apis.google.com https://*.posthog.com https://www.youtube.com;style-src blob: 'self' 'unsafe-inline' https://*.googleapis.com https://app.nango.dev https://api.nango.dev;worker-src blob: 'self' https://app.nango.dev https://api.nango.dev https://*.googleapis.com https://*.posthog.com;base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none';upgrade-insecure-requests",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Authorization, Etag, Content-Type, Content-Length, X-Nango-Signature, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset",
+          "x-ratelimit-limit": "2000",
+          "x-ratelimit-remaining": "1991",
+          "x-ratelimit-reset": "1781270176",
+          "vary": "Origin, X-Origin, Referer",
+          "server": "ESF",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "x-l2-request-path": "l2-managed-6"
+        },
+        "hash": "48e3306af08859020ff4b520a9a446da9f390e3b",
+        "request": {
+          "params": {
+            "fields": "sheets/properties(title,index)",
+            "includeGridData": "false"
+          }
+        }
+      },
+      "/v4/spreadsheets/1ByCvNNPORYq00exSfbxbom8kt_1AvqACP-BzOS8B8dU/values/'Sheet1'!A:Z": {
+        "response": {
+          "range": "Sheet1!A1:Z1002",
+          "majorDimension": "ROWS",
+          "values": [
+            [
+              "Order ID",
+              "Date",
+              "Product",
+              "Region",
+              "Amount (USD)"
+            ],
+            [
+              "ORD-1001",
+              "2026-06-04",
+              "Nango Demo",
+              "East",
+              "1262.21"
+            ],
+            [
+              "ORD-1002",
+              "2026-02-24",
+              "Gadget Max",
+              "Central",
+              "480.35"
+            ],
+            [
+              "ORD-1003",
+              "2026-04-02",
+              "Widget Pro",
+              "North",
+              "1132.26"
+            ],
+            [
+              "ORD-1004",
+              "2026-05-20",
+              "Widget Pro",
+              "Central",
+              "1034.25"
+            ],
+            [
+              "ORD-1005",
+              "2026-06-23",
+              "Module One",
+              "South",
+              "2273.58"
+            ],
+            [
+              "ORD-1006",
+              "2026-03-26",
+              "Widget Pro",
+              "South",
+              "3505.79"
+            ],
+            [
+              "ORD-1007",
+              "2026-03-09",
+              "Gizmo Lite",
+              "South",
+              "4788.2"
+            ],
+            [
+              "ORD-1008",
+              "2026-03-04",
+              "Gadget Max",
+              "West",
+              "528.75"
+            ],
+            [
+              "ORD-1009",
+              "2026-03-20",
+              "Contraption X",
+              "North",
+              "3662.17"
+            ],
+            [
+              "ORD-1010",
+              "2026-05-04",
+              "Module One",
+              "North",
+              "2782.6"
+            ],
+            [
+              "ORD-1011",
+              "2026-06-20",
+              "Apparatus S",
+              "Central",
+              "1001.83"
+            ],
+            [
+              "ORD-1012",
+              "2026-01-02",
+              "Doohickey 2.0",
+              "East",
+              "4926.85"
+            ],
+            [
+              "ORD-1013",
+              "2026-02-28",
+              "Gadget Max",
+              "West",
+              "1425.97"
+            ],
+            [
+              "ORD-1014",
+              "2026-06-27",
+              "Apparatus S",
+              "South",
+              "1882.4"
+            ],
+            [
+              "ORD-1015",
+              "2026-02-22",
+              "Contraption X",
+              "North",
+              "3065.2"
+            ],
+            [
+              "ORD-1016",
+              "2026-02-18",
+              "Doohickey 2.0",
+              "South",
+              "2338.19"
+            ],
+            [
+              "ORD-1017",
+              "2026-03-21",
+              "Doohickey 2.0",
+              "East",
+              "4222.12"
+            ],
+            [
+              "ORD-1018",
+              "2026-01-08",
+              "Widget Pro",
+              "East",
+              "2035.77"
+            ],
+            [
+              "ORD-1019",
+              "2026-01-07",
+              "Apparatus S",
+              "South",
+              "3294.42"
+            ],
+            [
+              "ORD-1020",
+              "2026-04-21",
+              "Sprocket Kit",
+              "South",
+              "1361.16"
+            ],
+            [
+              "ORD-1021",
+              "2026-02-24",
+              "Contraption X",
+              "Central",
+              "2170.75"
+            ],
+            [
+              "ORD-1022",
+              "2026-05-13",
+              "Apparatus S",
+              "South",
+              "4986.76"
+            ],
+            [
+              "ORD-1023",
+              "2026-02-17",
+              "Sprocket Kit",
+              "North",
+              "3791.12"
+            ],
+            [
+              "ORD-1024",
+              "2026-01-05",
+              "Gizmo Lite",
+              "West",
+              "3002.22"
+            ],
+            [
+              "ORD-1025",
+              "2026-04-13",
+              "Sprocket Kit",
+              "Central",
+              "1294.5"
+            ],
+            [
+              "ORD-1026",
+              "2026-05-28",
+              "Widget Pro",
+              "North",
+              "3424.47"
+            ],
+            [
+              "ORD-1027",
+              "2026-05-25",
+              "Contraption X",
+              "East",
+              "602.18"
+            ],
+            [
+              "ORD-1028",
+              "2026-04-06",
+              "Sprocket Kit",
+              "North",
+              "4771.39"
+            ],
+            [
+              "ORD-1029",
+              "2026-06-09",
+              "Gizmo Lite",
+              "Central",
+              "4567.51"
+            ],
+            [
+              "ORD-1030",
+              "2026-06-10",
+              "Doohickey 2.0",
+              "South",
+              "1900.87"
+            ],
+            [
+              "ORD-1031",
+              "2026-02-18",
+              "Widget Pro",
+              "Central",
+              "1654.57"
+            ],
+            [
+              "ORD-1032",
+              "2026-01-04",
+              "Apparatus S",
+              "East",
+              "1235.29"
+            ],
+            [
+              "ORD-1033",
+              "2026-02-19",
+              "Gadget Max",
+              "North",
+              "3672.94"
+            ],
+            [
+              "ORD-1034",
+              "2026-01-25",
+              "Gizmo Lite",
+              "South",
+              "3315.77"
+            ],
+            [
+              "ORD-1035",
+              "2026-05-06",
+              "Contraption X",
+              "Central",
+              "4368.54"
+            ],
+            [
+              "ORD-1036",
+              "2026-04-07",
+              "Doohickey 2.0",
+              "East",
+              "2025.01"
+            ],
+            [
+              "ORD-1037",
+              "2026-06-21",
+              "Apparatus S",
+              "West",
+              "4503.09"
+            ],
+            [
+              "ORD-1038",
+              "2026-04-04",
+              "Doohickey 2.0",
+              "South",
+              "366.93"
+            ],
+            [
+              "ORD-1039",
+              "2026-01-19",
+              "Doohickey 2.0",
+              "Central",
+              "1140.08"
+            ],
+            [
+              "ORD-1040",
+              "2026-01-23",
+              "Widget Pro",
+              "South",
+              "383.63"
+            ],
+            [
+              "ORD-1041",
+              "2026-01-28",
+              "Apparatus S",
+              "North",
+              "2595.07"
+            ],
+            [
+              "ORD-1042",
+              "2026-03-22",
+              "Sprocket Kit",
+              "South",
+              "2719.21"
+            ],
+            [
+              "ORD-1043",
+              "2026-06-19",
+              "Sprocket Kit",
+              "South",
+              "3933.87"
+            ],
+            [
+              "ORD-1044",
+              "2026-04-07",
+              "Gadget Max",
+              "North",
+              "3311.96"
+            ],
+            [
+              "ORD-1045",
+              "2026-03-14",
+              "Module One",
+              "West",
+              "4325.99"
+            ],
+            [
+              "ORD-1046",
+              "2026-01-22",
+              "Gadget Max",
+              "North",
+              "2042.98"
+            ],
+            [
+              "ORD-1047",
+              "2026-03-26",
+              "Gadget Max",
+              "South",
+              "998.37"
+            ],
+            [
+              "ORD-1048",
+              "2026-05-15",
+              "Gizmo Lite",
+              "West",
+              "958.27"
+            ],
+            [
+              "ORD-1049",
+              "2026-04-08",
+              "Gadget Max",
+              "West",
+              "4049.71"
+            ],
+            [
+              "ORD-1050",
+              "2026-05-04",
+              "Widget Pro",
+              "Central",
+              "4188.34"
+            ],
+            [
+              "ORD-1051",
+              "2026-01-25",
+              "Doohickey 2.0",
+              "South",
+              "2061.75"
+            ],
+            [
+              "ORD-1052",
+              "2026-04-07",
+              "Module One",
+              "North",
+              "864.95"
+            ],
+            [
+              "ORD-1053",
+              "2026-01-13",
+              "Contraption X",
+              "West",
+              "1461.98"
+            ],
+            [
+              "ORD-1054",
+              "2026-06-24",
+              "Sprocket Kit",
+              "South",
+              "989.99"
+            ],
+            [
+              "ORD-1055",
+              "2026-02-02",
+              "Widget Pro",
+              "East",
+              "332.97"
+            ],
+            [
+              "ORD-1056",
+              "2026-05-16",
+              "Gizmo Lite",
+              "North",
+              "4805.86"
+            ],
+            [
+              "ORD-1057",
+              "2026-01-28",
+              "Gizmo Lite",
+              "North",
+              "2995.42"
+            ],
+            [
+              "ORD-1058",
+              "2026-06-28",
+              "Doohickey 2.0",
+              "West",
+              "643.44"
+            ],
+            [
+              "ORD-1059",
+              "2026-05-08",
+              "Widget Pro",
+              "Central",
+              "455.82"
+            ],
+            [
+              "ORD-1060",
+              "2026-06-19",
+              "Apparatus S",
+              "East",
+              "1061.08"
+            ],
+            [
+              "ORD-1061",
+              "2026-06-11",
+              "Doohickey 2.0",
+              "East",
+              "2009.14"
+            ],
+            [
+              "ORD-1062",
+              "2026-06-21",
+              "Contraption X",
+              "West",
+              "1615.08"
+            ],
+            [
+              "ORD-1063",
+              "2026-01-01",
+              "Sprocket Kit",
+              "Central",
+              "4992.35"
+            ],
+            [
+              "ORD-1064",
+              "2026-01-03",
+              "Doohickey 2.0",
+              "Central",
+              "1362.74"
+            ],
+            [
+              "ORD-1065",
+              "2026-03-03",
+              "Doohickey 2.0",
+              "East",
+              "1460.69"
+            ],
+            [
+              "ORD-1066",
+              "2026-04-27",
+              "Contraption X",
+              "Central",
+              "4920.07"
+            ],
+            [
+              "ORD-1067",
+              "2026-06-17",
+              "Widget Pro",
+              "Central",
+              "1531.92"
+            ],
+            [
+              "ORD-1068",
+              "2026-06-04",
+              "Gizmo Lite",
+              "East",
+              "621.37"
+            ],
+            [
+              "ORD-1069",
+              "2026-01-24",
+              "Gizmo Lite",
+              "East",
+              "1444.69"
+            ],
+            [
+              "ORD-1070",
+              "2026-02-23",
+              "Apparatus S",
+              "South",
+              "3453.11"
+            ],
+            [
+              "ORD-1071",
+              "2026-03-17",
+              "Sprocket Kit",
+              "East",
+              "4531.42"
+            ],
+            [
+              "ORD-1072",
+              "2026-01-03",
+              "Module One",
+              "East",
+              "268.23"
+            ],
+            [
+              "ORD-1073",
+              "2026-03-25",
+              "Gizmo Lite",
+              "East",
+              "849.83"
+            ],
+            [
+              "ORD-1074",
+              "2026-04-18",
+              "Module One",
+              "Central",
+              "97.87"
+            ],
+            [
+              "ORD-1075",
+              "2026-01-23",
+              "Gizmo Lite",
+              "Central",
+              "228.34"
+            ],
+            [
+              "ORD-1076",
+              "2026-03-19",
+              "Gizmo Lite",
+              "West",
+              "680.86"
+            ],
+            [
+              "ORD-1077",
+              "2026-03-12",
+              "Widget Pro",
+              "East",
+              "1089.88"
+            ],
+            [
+              "ORD-1078",
+              "2026-02-22",
+              "Gadget Max",
+              "East",
+              "3911.58"
+            ],
+            [
+              "ORD-1079",
+              "2026-04-20",
+              "Gizmo Lite",
+              "South",
+              "4329.8"
+            ],
+            [
+              "ORD-1080",
+              "2026-02-14",
+              "Widget Pro",
+              "South",
+              "3695.99"
+            ],
+            [
+              "ORD-1081",
+              "2026-03-26",
+              "Module One",
+              "South",
+              "1370.69"
+            ],
+            [
+              "ORD-1082",
+              "2026-06-04",
+              "Module One",
+              "North",
+              "4300.04"
+            ],
+            [
+              "ORD-1083",
+              "2026-02-07",
+              "Sprocket Kit",
+              "East",
+              "1560.69"
+            ],
+            [
+              "ORD-1084",
+              "2026-02-08",
+              "Widget Pro",
+              "South",
+              "2022.41"
+            ],
+            [
+              "ORD-1085",
+              "2026-03-28",
+              "Gadget Max",
+              "East",
+              "1788.17"
+            ],
+            [
+              "ORD-1086",
+              "2026-05-13",
+              "Apparatus S",
+              "North",
+              "620.94"
+            ],
+            [
+              "ORD-1087",
+              "2026-03-06",
+              "Contraption X",
+              "North",
+              "586.59"
+            ],
+            [
+              "ORD-1088",
+              "2026-04-12",
+              "Apparatus S",
+              "West",
+              "3050.73"
+            ],
+            [
+              "ORD-1089",
+              "2026-05-04",
+              "Module One",
+              "Central",
+              "990.89"
+            ],
+            [
+              "ORD-1090",
+              "2026-01-23",
+              "Module One",
+              "North",
+              "2623.61"
+            ],
+            [
+              "ORD-1091",
+              "2026-05-22",
+              "Doohickey 2.0",
+              "East",
+              "2184.92"
+            ],
+            [
+              "ORD-1092",
+              "2026-06-11",
+              "Apparatus S",
+              "North",
+              "3612.78"
+            ],
+            [
+              "ORD-1093",
+              "2026-03-17",
+              "Contraption X",
+              "West",
+              "1664.61"
+            ],
+            [
+              "ORD-1094",
+              "2026-06-10",
+              "Gizmo Lite",
+              "South",
+              "2131.21"
+            ],
+            [
+              "ORD-1095",
+              "2026-04-22",
+              "Gizmo Lite",
+              "Central",
+              "2867.07"
+            ],
+            [
+              "ORD-1096",
+              "2026-04-18",
+              "Widget Pro",
+              "East",
+              "1470.22"
+            ],
+            [
+              "ORD-1097",
+              "2026-04-26",
+              "Apparatus S",
+              "West",
+              "2236.84"
+            ],
+            [
+              "ORD-1098",
+              "2026-06-07",
+              "Sprocket Kit",
+              "South",
+              "3311.31"
+            ],
+            [
+              "ORD-1099",
+              "2026-03-17",
+              "Apparatus S",
+              "North",
+              "4101.2"
+            ],
+            [
+              "ORD-1100",
+              "2026-02-22",
+              "Contraption X",
+              "South",
+              "4042.49"
+            ],
+            [
+              "ORD-9001",
+              "2026-06-12",
+              "Widget Pro",
+              "North",
+              "4321"
+            ],
+            [
+              "ORD-9002",
+              "2026-06-12",
+              "Gadget Max",
+              "West",
+              "999"
+            ]
+          ]
+        },
+        "status": 200,
+        "headers": {
+          "date": "Fri, 12 Jun 2026 13:15:20 GMT",
+          "content-type": "application/json; charset=UTF-8",
+          "transfer-encoding": "chunked",
+          "connection": "keep-alive",
+          "x-xss-protection": "0",
+          "x-content-type-options": "nosniff",
+          "x-download-options": "noopen",
+          "x-frame-options": "SAMEORIGIN",
+          "x-dns-prefetch-control": "off",
+          "strict-transport-security": "max-age=5184000; includeSubDomains",
+          "content-security-policy-report-only": "default-src 'self' https://app.nango.dev https://api.nango.dev https://connect.nango.dev;child-src 'self';connect-src 'self' https://*.google-analytics.com https://*.sentry.io https://app.nango.dev https://api.nango.dev wss://api.nango.dev/ https://connect.nango.dev https://*.posthog.com https://*.stripe.com;font-src 'self' https://*.googleapis.com https://*.gstatic.com;frame-src 'self' https://accounts.google.com https://app.nango.dev https://api.nango.dev https://connect.nango.dev https://www.youtube.com https://*.stripe.com;img-src 'self' data: https://app.nango.dev https://api.nango.dev https://*.google-analytics.com https://*.googleapis.com https://*.posthog.com https://img.logo.dev https://*.ytimg.com;manifest-src 'self';media-src 'self';object-src 'self';script-src 'self' 'unsafe-eval' 'unsafe-inline' https://app.nango.dev https://api.nango.dev https://*.stripe.com https://*.google-analytics.com https://*.googleapis.com https://apis.google.com https://*.posthog.com https://www.youtube.com;style-src blob: 'self' 'unsafe-inline' https://*.googleapis.com https://app.nango.dev https://api.nango.dev;worker-src blob: 'self' https://app.nango.dev https://api.nango.dev https://*.googleapis.com https://*.posthog.com;base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none';upgrade-insecure-requests",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Authorization, Etag, Content-Type, Content-Length, X-Nango-Signature, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset",
+          "x-ratelimit-limit": "2000",
+          "x-ratelimit-remaining": "1990",
+          "x-ratelimit-reset": "1781270176",
+          "vary": "Origin, X-Origin, Referer",
+          "server": "ESF",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "x-l2-request-path": "l2-managed-6"
+        },
+        "hash": "9e5e32b34eff9bd7881ff399d49ccbb15aeea858",
+        "request": {
+          "params": {
+            "majorDimension": "ROWS",
+            "valueRenderOption": "FORMATTED_VALUE"
+          }
+        }
+      }
+    }
+  }
+}

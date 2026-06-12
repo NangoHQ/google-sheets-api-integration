@@ -1,0 +1,1040 @@
+{
+  "nango": {
+    "getMetadata": {
+      "spreadsheetId": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms"
+    },
+    "batchSave": {
+      "Lead": [
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:2",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 2,
+          "values": [
+            "Alexandra",
+            "Female",
+            "4. Senior",
+            "CA",
+            "English",
+            "Drama Club"
+          ],
+          "data": {
+            "Student Name": "Alexandra",
+            "Gender": "Female",
+            "Class Level": "4. Senior",
+            "Home State": "CA",
+            "Major": "English",
+            "Extracurricular Activity": "Drama Club"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:3",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 3,
+          "values": [
+            "Andrew",
+            "Male",
+            "1. Freshman",
+            "SD",
+            "Math",
+            "Lacrosse"
+          ],
+          "data": {
+            "Student Name": "Andrew",
+            "Gender": "Male",
+            "Class Level": "1. Freshman",
+            "Home State": "SD",
+            "Major": "Math",
+            "Extracurricular Activity": "Lacrosse"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:4",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 4,
+          "values": [
+            "Anna",
+            "Female",
+            "1. Freshman",
+            "NC",
+            "English",
+            "Basketball"
+          ],
+          "data": {
+            "Student Name": "Anna",
+            "Gender": "Female",
+            "Class Level": "1. Freshman",
+            "Home State": "NC",
+            "Major": "English",
+            "Extracurricular Activity": "Basketball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:5",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 5,
+          "values": [
+            "Becky",
+            "Female",
+            "2. Sophomore",
+            "SD",
+            "Art",
+            "Baseball"
+          ],
+          "data": {
+            "Student Name": "Becky",
+            "Gender": "Female",
+            "Class Level": "2. Sophomore",
+            "Home State": "SD",
+            "Major": "Art",
+            "Extracurricular Activity": "Baseball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:6",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 6,
+          "values": [
+            "Benjamin",
+            "Male",
+            "4. Senior",
+            "WI",
+            "English",
+            "Basketball"
+          ],
+          "data": {
+            "Student Name": "Benjamin",
+            "Gender": "Male",
+            "Class Level": "4. Senior",
+            "Home State": "WI",
+            "Major": "English",
+            "Extracurricular Activity": "Basketball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:7",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 7,
+          "values": [
+            "Carl",
+            "Male",
+            "3. Junior",
+            "MD",
+            "Art",
+            "Debate"
+          ],
+          "data": {
+            "Student Name": "Carl",
+            "Gender": "Male",
+            "Class Level": "3. Junior",
+            "Home State": "MD",
+            "Major": "Art",
+            "Extracurricular Activity": "Debate"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:8",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 8,
+          "values": [
+            "Carrie",
+            "Female",
+            "3. Junior",
+            "NE",
+            "English",
+            "Track & Field"
+          ],
+          "data": {
+            "Student Name": "Carrie",
+            "Gender": "Female",
+            "Class Level": "3. Junior",
+            "Home State": "NE",
+            "Major": "English",
+            "Extracurricular Activity": "Track & Field"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:9",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 9,
+          "values": [
+            "Dorothy",
+            "Female",
+            "4. Senior",
+            "MD",
+            "Math",
+            "Lacrosse"
+          ],
+          "data": {
+            "Student Name": "Dorothy",
+            "Gender": "Female",
+            "Class Level": "4. Senior",
+            "Home State": "MD",
+            "Major": "Math",
+            "Extracurricular Activity": "Lacrosse"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:10",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 10,
+          "values": [
+            "Dylan",
+            "Male",
+            "1. Freshman",
+            "MA",
+            "Math",
+            "Baseball"
+          ],
+          "data": {
+            "Student Name": "Dylan",
+            "Gender": "Male",
+            "Class Level": "1. Freshman",
+            "Home State": "MA",
+            "Major": "Math",
+            "Extracurricular Activity": "Baseball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:11",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 11,
+          "values": [
+            "Edward",
+            "Male",
+            "3. Junior",
+            "FL",
+            "English",
+            "Drama Club"
+          ],
+          "data": {
+            "Student Name": "Edward",
+            "Gender": "Male",
+            "Class Level": "3. Junior",
+            "Home State": "FL",
+            "Major": "English",
+            "Extracurricular Activity": "Drama Club"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:12",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 12,
+          "values": [
+            "Ellen",
+            "Female",
+            "1. Freshman",
+            "WI",
+            "Physics",
+            "Drama Club"
+          ],
+          "data": {
+            "Student Name": "Ellen",
+            "Gender": "Female",
+            "Class Level": "1. Freshman",
+            "Home State": "WI",
+            "Major": "Physics",
+            "Extracurricular Activity": "Drama Club"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:13",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 13,
+          "values": [
+            "Fiona",
+            "Female",
+            "1. Freshman",
+            "MA",
+            "Art",
+            "Debate"
+          ],
+          "data": {
+            "Student Name": "Fiona",
+            "Gender": "Female",
+            "Class Level": "1. Freshman",
+            "Home State": "MA",
+            "Major": "Art",
+            "Extracurricular Activity": "Debate"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:14",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 14,
+          "values": [
+            "John",
+            "Male",
+            "3. Junior",
+            "CA",
+            "Physics",
+            "Basketball"
+          ],
+          "data": {
+            "Student Name": "John",
+            "Gender": "Male",
+            "Class Level": "3. Junior",
+            "Home State": "CA",
+            "Major": "Physics",
+            "Extracurricular Activity": "Basketball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:15",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 15,
+          "values": [
+            "Jonathan",
+            "Male",
+            "2. Sophomore",
+            "SC",
+            "Math",
+            "Debate"
+          ],
+          "data": {
+            "Student Name": "Jonathan",
+            "Gender": "Male",
+            "Class Level": "2. Sophomore",
+            "Home State": "SC",
+            "Major": "Math",
+            "Extracurricular Activity": "Debate"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:16",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 16,
+          "values": [
+            "Joseph",
+            "Male",
+            "1. Freshman",
+            "AK",
+            "English",
+            "Drama Club"
+          ],
+          "data": {
+            "Student Name": "Joseph",
+            "Gender": "Male",
+            "Class Level": "1. Freshman",
+            "Home State": "AK",
+            "Major": "English",
+            "Extracurricular Activity": "Drama Club"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:17",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 17,
+          "values": [
+            "Josephine",
+            "Female",
+            "1. Freshman",
+            "NY",
+            "Math",
+            "Debate"
+          ],
+          "data": {
+            "Student Name": "Josephine",
+            "Gender": "Female",
+            "Class Level": "1. Freshman",
+            "Home State": "NY",
+            "Major": "Math",
+            "Extracurricular Activity": "Debate"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:18",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 18,
+          "values": [
+            "Karen",
+            "Female",
+            "2. Sophomore",
+            "NH",
+            "English",
+            "Basketball"
+          ],
+          "data": {
+            "Student Name": "Karen",
+            "Gender": "Female",
+            "Class Level": "2. Sophomore",
+            "Home State": "NH",
+            "Major": "English",
+            "Extracurricular Activity": "Basketball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:19",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 19,
+          "values": [
+            "Kevin",
+            "Male",
+            "2. Sophomore",
+            "NE",
+            "Physics",
+            "Drama Club"
+          ],
+          "data": {
+            "Student Name": "Kevin",
+            "Gender": "Male",
+            "Class Level": "2. Sophomore",
+            "Home State": "NE",
+            "Major": "Physics",
+            "Extracurricular Activity": "Drama Club"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:20",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 20,
+          "values": [
+            "Lisa",
+            "Female",
+            "3. Junior",
+            "SC",
+            "Art",
+            "Lacrosse"
+          ],
+          "data": {
+            "Student Name": "Lisa",
+            "Gender": "Female",
+            "Class Level": "3. Junior",
+            "Home State": "SC",
+            "Major": "Art",
+            "Extracurricular Activity": "Lacrosse"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:21",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 21,
+          "values": [
+            "Mary",
+            "Female",
+            "2. Sophomore",
+            "AK",
+            "Physics",
+            "Track & Field"
+          ],
+          "data": {
+            "Student Name": "Mary",
+            "Gender": "Female",
+            "Class Level": "2. Sophomore",
+            "Home State": "AK",
+            "Major": "Physics",
+            "Extracurricular Activity": "Track & Field"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:22",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 22,
+          "values": [
+            "Maureen",
+            "Female",
+            "1. Freshman",
+            "CA",
+            "Physics",
+            "Basketball"
+          ],
+          "data": {
+            "Student Name": "Maureen",
+            "Gender": "Female",
+            "Class Level": "1. Freshman",
+            "Home State": "CA",
+            "Major": "Physics",
+            "Extracurricular Activity": "Basketball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:23",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 23,
+          "values": [
+            "Nick",
+            "Male",
+            "4. Senior",
+            "NY",
+            "Art",
+            "Baseball"
+          ],
+          "data": {
+            "Student Name": "Nick",
+            "Gender": "Male",
+            "Class Level": "4. Senior",
+            "Home State": "NY",
+            "Major": "Art",
+            "Extracurricular Activity": "Baseball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:24",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 24,
+          "values": [
+            "Olivia",
+            "Female",
+            "4. Senior",
+            "NC",
+            "Physics",
+            "Track & Field"
+          ],
+          "data": {
+            "Student Name": "Olivia",
+            "Gender": "Female",
+            "Class Level": "4. Senior",
+            "Home State": "NC",
+            "Major": "Physics",
+            "Extracurricular Activity": "Track & Field"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:25",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 25,
+          "values": [
+            "Pamela",
+            "Female",
+            "3. Junior",
+            "RI",
+            "Math",
+            "Baseball"
+          ],
+          "data": {
+            "Student Name": "Pamela",
+            "Gender": "Female",
+            "Class Level": "3. Junior",
+            "Home State": "RI",
+            "Major": "Math",
+            "Extracurricular Activity": "Baseball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:26",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 26,
+          "values": [
+            "Patrick",
+            "Male",
+            "1. Freshman",
+            "NY",
+            "Art",
+            "Lacrosse"
+          ],
+          "data": {
+            "Student Name": "Patrick",
+            "Gender": "Male",
+            "Class Level": "1. Freshman",
+            "Home State": "NY",
+            "Major": "Art",
+            "Extracurricular Activity": "Lacrosse"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:27",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 27,
+          "values": [
+            "Robert",
+            "Male",
+            "1. Freshman",
+            "CA",
+            "English",
+            "Track & Field"
+          ],
+          "data": {
+            "Student Name": "Robert",
+            "Gender": "Male",
+            "Class Level": "1. Freshman",
+            "Home State": "CA",
+            "Major": "English",
+            "Extracurricular Activity": "Track & Field"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:28",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 28,
+          "values": [
+            "Sean",
+            "Male",
+            "1. Freshman",
+            "NH",
+            "Physics",
+            "Track & Field"
+          ],
+          "data": {
+            "Student Name": "Sean",
+            "Gender": "Male",
+            "Class Level": "1. Freshman",
+            "Home State": "NH",
+            "Major": "Physics",
+            "Extracurricular Activity": "Track & Field"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:29",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 29,
+          "values": [
+            "Stacy",
+            "Female",
+            "1. Freshman",
+            "NY",
+            "Math",
+            "Baseball"
+          ],
+          "data": {
+            "Student Name": "Stacy",
+            "Gender": "Female",
+            "Class Level": "1. Freshman",
+            "Home State": "NY",
+            "Major": "Math",
+            "Extracurricular Activity": "Baseball"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:30",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 30,
+          "values": [
+            "Thomas",
+            "Male",
+            "2. Sophomore",
+            "RI",
+            "Art",
+            "Lacrosse"
+          ],
+          "data": {
+            "Student Name": "Thomas",
+            "Gender": "Male",
+            "Class Level": "2. Sophomore",
+            "Home State": "RI",
+            "Major": "Art",
+            "Extracurricular Activity": "Lacrosse"
+          }
+        },
+        {
+          "id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms:0:31",
+          "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms",
+          "sheet_id": 0,
+          "sheet_title": "Class Data",
+          "row_number": 31,
+          "values": [
+            "Will",
+            "Male",
+            "4. Senior",
+            "FL",
+            "Math",
+            "Debate"
+          ],
+          "data": {
+            "Student Name": "Will",
+            "Gender": "Male",
+            "Class Level": "4. Senior",
+            "Home State": "FL",
+            "Major": "Math",
+            "Extracurricular Activity": "Debate"
+          }
+        }
+      ]
+    },
+    "batchDelete": {
+      "Lead": []
+    }
+  },
+  "api": {
+    "get": {
+      "/v4/spreadsheets/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms": {
+        "response": {
+          "properties": {
+            "title": "Example Spreadsheet"
+          },
+          "sheets": [
+            {
+              "properties": {
+                "sheetId": 0,
+                "title": "Class Data",
+                "index": 0
+              }
+            }
+          ]
+        },
+        "status": 200,
+        "headers": {
+          "date": "Thu, 11 Jun 2026 23:06:03 GMT",
+          "content-type": "application/json; charset=UTF-8",
+          "transfer-encoding": "chunked",
+          "connection": "keep-alive",
+          "x-xss-protection": "0",
+          "x-content-type-options": "nosniff",
+          "x-download-options": "noopen",
+          "x-frame-options": "SAMEORIGIN",
+          "x-dns-prefetch-control": "off",
+          "strict-transport-security": "max-age=5184000; includeSubDomains",
+          "content-security-policy-report-only": "default-src 'self' https://app.nango.dev https://api.nango.dev https://connect.nango.dev;child-src 'self';connect-src 'self' https://*.google-analytics.com https://*.sentry.io https://app.nango.dev https://api.nango.dev wss://api.nango.dev/ https://connect.nango.dev https://*.posthog.com https://*.stripe.com;font-src 'self' https://*.googleapis.com https://*.gstatic.com;frame-src 'self' https://accounts.google.com https://app.nango.dev https://api.nango.dev https://connect.nango.dev https://www.youtube.com https://*.stripe.com;img-src 'self' data: https://app.nango.dev https://api.nango.dev https://*.google-analytics.com https://*.googleapis.com https://*.posthog.com https://img.logo.dev https://*.ytimg.com;manifest-src 'self';media-src 'self';object-src 'self';script-src 'self' 'unsafe-eval' 'unsafe-inline' https://app.nango.dev https://api.nango.dev https://*.stripe.com https://*.google-analytics.com https://*.googleapis.com https://apis.google.com https://*.posthog.com https://www.youtube.com;style-src blob: 'self' 'unsafe-inline' https://*.googleapis.com https://app.nango.dev https://api.nango.dev;worker-src blob: 'self' https://app.nango.dev https://api.nango.dev https://*.googleapis.com https://*.posthog.com;base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none';upgrade-insecure-requests",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Authorization, Etag, Content-Type, Content-Length, X-Nango-Signature, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset",
+          "x-ratelimit-limit": "2000",
+          "x-ratelimit-remaining": "1993",
+          "x-ratelimit-reset": "1781219207",
+          "vary": "Origin, X-Origin, Referer",
+          "server": "ESF",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "x-l2-request-path": "l2-managed-6"
+        },
+        "hash": "e0a2fa62056139e10d02e679ae060d1d6a670626",
+        "request": {
+          "params": {
+            "fields": "properties/title,sheets/properties(sheetId,title,index)",
+            "includeGridData": "false"
+          }
+        }
+      },
+      "/v4/spreadsheets/1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms/values/'Class%20Data'!A%3AZ": {
+        "response": {
+          "range": "'Class Data'!A1:V101",
+          "majorDimension": "ROWS",
+          "values": [
+            [
+              "Student Name",
+              "Gender",
+              "Class Level",
+              "Home State",
+              "Major",
+              "Extracurricular Activity"
+            ],
+            [
+              "Alexandra",
+              "Female",
+              "4. Senior",
+              "CA",
+              "English",
+              "Drama Club"
+            ],
+            [
+              "Andrew",
+              "Male",
+              "1. Freshman",
+              "SD",
+              "Math",
+              "Lacrosse"
+            ],
+            [
+              "Anna",
+              "Female",
+              "1. Freshman",
+              "NC",
+              "English",
+              "Basketball"
+            ],
+            [
+              "Becky",
+              "Female",
+              "2. Sophomore",
+              "SD",
+              "Art",
+              "Baseball"
+            ],
+            [
+              "Benjamin",
+              "Male",
+              "4. Senior",
+              "WI",
+              "English",
+              "Basketball"
+            ],
+            [
+              "Carl",
+              "Male",
+              "3. Junior",
+              "MD",
+              "Art",
+              "Debate"
+            ],
+            [
+              "Carrie",
+              "Female",
+              "3. Junior",
+              "NE",
+              "English",
+              "Track & Field"
+            ],
+            [
+              "Dorothy",
+              "Female",
+              "4. Senior",
+              "MD",
+              "Math",
+              "Lacrosse"
+            ],
+            [
+              "Dylan",
+              "Male",
+              "1. Freshman",
+              "MA",
+              "Math",
+              "Baseball"
+            ],
+            [
+              "Edward",
+              "Male",
+              "3. Junior",
+              "FL",
+              "English",
+              "Drama Club"
+            ],
+            [
+              "Ellen",
+              "Female",
+              "1. Freshman",
+              "WI",
+              "Physics",
+              "Drama Club"
+            ],
+            [
+              "Fiona",
+              "Female",
+              "1. Freshman",
+              "MA",
+              "Art",
+              "Debate"
+            ],
+            [
+              "John",
+              "Male",
+              "3. Junior",
+              "CA",
+              "Physics",
+              "Basketball"
+            ],
+            [
+              "Jonathan",
+              "Male",
+              "2. Sophomore",
+              "SC",
+              "Math",
+              "Debate"
+            ],
+            [
+              "Joseph",
+              "Male",
+              "1. Freshman",
+              "AK",
+              "English",
+              "Drama Club"
+            ],
+            [
+              "Josephine",
+              "Female",
+              "1. Freshman",
+              "NY",
+              "Math",
+              "Debate"
+            ],
+            [
+              "Karen",
+              "Female",
+              "2. Sophomore",
+              "NH",
+              "English",
+              "Basketball"
+            ],
+            [
+              "Kevin",
+              "Male",
+              "2. Sophomore",
+              "NE",
+              "Physics",
+              "Drama Club"
+            ],
+            [
+              "Lisa",
+              "Female",
+              "3. Junior",
+              "SC",
+              "Art",
+              "Lacrosse"
+            ],
+            [
+              "Mary",
+              "Female",
+              "2. Sophomore",
+              "AK",
+              "Physics",
+              "Track & Field"
+            ],
+            [
+              "Maureen",
+              "Female",
+              "1. Freshman",
+              "CA",
+              "Physics",
+              "Basketball"
+            ],
+            [
+              "Nick",
+              "Male",
+              "4. Senior",
+              "NY",
+              "Art",
+              "Baseball"
+            ],
+            [
+              "Olivia",
+              "Female",
+              "4. Senior",
+              "NC",
+              "Physics",
+              "Track & Field"
+            ],
+            [
+              "Pamela",
+              "Female",
+              "3. Junior",
+              "RI",
+              "Math",
+              "Baseball"
+            ],
+            [
+              "Patrick",
+              "Male",
+              "1. Freshman",
+              "NY",
+              "Art",
+              "Lacrosse"
+            ],
+            [
+              "Robert",
+              "Male",
+              "1. Freshman",
+              "CA",
+              "English",
+              "Track & Field"
+            ],
+            [
+              "Sean",
+              "Male",
+              "1. Freshman",
+              "NH",
+              "Physics",
+              "Track & Field"
+            ],
+            [
+              "Stacy",
+              "Female",
+              "1. Freshman",
+              "NY",
+              "Math",
+              "Baseball"
+            ],
+            [
+              "Thomas",
+              "Male",
+              "2. Sophomore",
+              "RI",
+              "Art",
+              "Lacrosse"
+            ],
+            [
+              "Will",
+              "Male",
+              "4. Senior",
+              "FL",
+              "Math",
+              "Debate"
+            ]
+          ]
+        },
+        "status": 200,
+        "headers": {
+          "date": "Thu, 11 Jun 2026 23:06:03 GMT",
+          "content-type": "application/json; charset=UTF-8",
+          "transfer-encoding": "chunked",
+          "connection": "keep-alive",
+          "x-xss-protection": "0",
+          "x-content-type-options": "nosniff",
+          "x-download-options": "noopen",
+          "x-frame-options": "SAMEORIGIN",
+          "x-dns-prefetch-control": "off",
+          "strict-transport-security": "max-age=5184000; includeSubDomains",
+          "content-security-policy-report-only": "default-src 'self' https://app.nango.dev https://api.nango.dev https://connect.nango.dev;child-src 'self';connect-src 'self' https://*.google-analytics.com https://*.sentry.io https://app.nango.dev https://api.nango.dev wss://api.nango.dev/ https://connect.nango.dev https://*.posthog.com https://*.stripe.com;font-src 'self' https://*.googleapis.com https://*.gstatic.com;frame-src 'self' https://accounts.google.com https://app.nango.dev https://api.nango.dev https://connect.nango.dev https://www.youtube.com https://*.stripe.com;img-src 'self' data: https://app.nango.dev https://api.nango.dev https://*.google-analytics.com https://*.googleapis.com https://*.posthog.com https://img.logo.dev https://*.ytimg.com;manifest-src 'self';media-src 'self';object-src 'self';script-src 'self' 'unsafe-eval' 'unsafe-inline' https://app.nango.dev https://api.nango.dev https://*.stripe.com https://*.google-analytics.com https://*.googleapis.com https://apis.google.com https://*.posthog.com https://www.youtube.com;style-src blob: 'self' 'unsafe-inline' https://*.googleapis.com https://app.nango.dev https://api.nango.dev;worker-src blob: 'self' https://app.nango.dev https://api.nango.dev https://*.googleapis.com https://*.posthog.com;base-uri 'self';form-action 'self';frame-ancestors 'self';script-src-attr 'none';upgrade-insecure-requests",
+          "access-control-allow-origin": "*",
+          "access-control-expose-headers": "Authorization, Etag, Content-Type, Content-Length, X-Nango-Signature, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset",
+          "x-ratelimit-limit": "2000",
+          "x-ratelimit-remaining": "1992",
+          "x-ratelimit-reset": "1781219207",
+          "vary": "Origin, X-Origin, Referer",
+          "server": "ESF",
+          "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+          "x-l2-request-path": "l2-managed-6"
+        },
+        "hash": "4fc26cd2d93fe7bd6b7163df59644c239aa61ce5",
+        "request": {
+          "params": {
+            "majorDimension": "ROWS",
+            "valueRenderOption": "FORMATTED_VALUE"
+          }
+        }
+      }
+    }
+  }
+}
